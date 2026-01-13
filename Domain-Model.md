@@ -1,5 +1,3 @@
-# Domain Model
-
 This page describes the core domain concepts used by the Adaptive Workout Recommender and explains how they relate to one another. The domain model represents the system’s understanding of users, training structure, and historical performance.
 
 # User
@@ -109,3 +107,8 @@ Model Weights store per-exercise regression parameters used to recommend trainin
 Weights are associated with a specific user and exercise and are updated incrementally over time based on logged performance.
 
 They enable the system to adapt load recommendations without requiring complex or opaque models.
+
+# Database Schema
+
+The domain model is reflected in the database schema:
+![Database Schema](https://github.com/jovandrobnjak02/adaptive-workout-recommender/blob/6324d66bd92a9854c2a1a49ba1e6cdf2cb30b5ee/imgs/database_diagram.png?raw=true)
