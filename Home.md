@@ -38,7 +38,7 @@ Many features commonly found in fitness applications (periodization, deloads, in
 These omissions are documented transparently in the Limitations & Roadmap section.
 
 # Links to other pages
-1. System Architecture
+1. [System Architecture](https://github.com/jovandrobnjak02/adaptive-workout-recommender/wiki/System-Architecture)
 1. Domain Model
 1. Workout Generation Logic
 1. Load Recommendation Algorithm
