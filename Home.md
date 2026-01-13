@@ -41,4 +41,4 @@ These omissions are documented transparently in the Limitations & Roadmap sectio
 1. [System Architecture](https://github.com/jovandrobnjak02/adaptive-workout-recommender/wiki/System-Architecture)
 1. [Domain Model](https://github.com/jovandrobnjak02/adaptive-workout-recommender/wiki/Domain-Model)
 1. [Workout Generation and Adaptation Logic](https://github.com/jovandrobnjak02/adaptive-workout-recommender/wiki/Workout-Generation-and-Adaptation-Logic)
-1. Future Improvements
+1. [Future Improvements](https://github.com/jovandrobnjak02/adaptive-workout-recommender/wiki/Future-Improvements)
