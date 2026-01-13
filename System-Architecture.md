@@ -1,7 +1,3 @@
-# System Architecture
-
-This page describes the high-level architecture of the Adaptive Workout Recommender.
-
 # Architectural Overview
 
 At a high level, the application follows a layered architecture:
