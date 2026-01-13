@@ -5,23 +5,23 @@ The improvements are grouped into new features and technical improvements.
 # New Features
 ## External Fatigue and Readiness Data
 
-Right now, readiness is entered manually by the user. In the future, the system could use data from smart watches or fitness trackers to estimate fatigue more accurately.
+In the current system, readiness is collected manually through user input. A future version could improve fatigue estimation by integrating data from external sources such as smart watches and fitness trackers.
 
-This could include sleep duration, sleep quality, resting heart rate, heart rate variability (HRV), and daily activity levels. Using this data would reduce guesswork and help the system respond better to recovery and fatigue.
+Metrics such as sleep duration and quality, resting heart rate, heart rate variability (HRV), and daily activity levels could be used to provide a more objective measure of recovery. This would reduce reliance on subjective self-reporting and allow the system to react more accurately to accumulated fatigue.
 
-## Learning Improved with Expert Knowledge
+## Learning Enhanced by Expert Knowledge
 
-The current learning method is simple and based only on past training data. This works well for an MVP, but future versions could combine learning with expert training rules.
+The current learning approach is deliberately simple and purely data-driven. While this supports explainability, future versions could benefit from incorporating expert-defined training principles alongside learned behavior.
 
-For example, the system could progress compound exercises differently from isolation exercises, or adjust progression speed based on experience level. Expert rules would guide the learning process without making it complex or hard to understand.
+For example, progression rates could differ between compound and isolation exercises, or between beginner and advanced users. Expert rules could act as soft constraints that guide learning rather than replace it, allowing the system to remain adaptive while respecting established strength training practices.
 
 ## Advanced Training Adjustments
 
-Several common training concepts are not included in the MVP but could be added later.
+Several important training concepts were intentionally excluded from the MVP but represent natural extensions of the system.
 
-The system could track reps in reserve (RIR) to better measure effort and fatigue. It could also introduce deload weeks when fatigue stays high for too long, or generate recovery-focused sessions on low-readiness days.
+Future versions could support tracking reps in reserve (RIR) to better estimate effort and fatigue, enabling more precise intensity control. The system could also introduce deload weeks when sustained fatigue or stalled performance is detected, as well as recovery-focused sessions during periods of low readiness.
 
-Other improvements could include adapting workouts after missed training days, handling injuries by avoiding certain exercises, and allowing exercise substitutions during a workout when equipment is unavailable.
+Additional improvements could include missed workout adaptation, where the system adjusts volume or intensity after time off, and injury awareness, allowing certain exercises to be avoided or replaced. The ability to substitute exercises mid-workout, for example when equipment is unavailable, would further improve real-world usability.
 
 # Technical Improvements
 ## User Interface
