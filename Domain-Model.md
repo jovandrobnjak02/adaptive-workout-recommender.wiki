@@ -111,4 +111,4 @@ They enable the system to adapt load recommendations without requiring complex o
 # Database Schema
 
 The domain model is reflected in the database schema:
-![Database Schema](https://github.com/jovandrobnjak02/adaptive-workout-recommender/blob/6324d66bd92a9854c2a1a49ba1e6cdf2cb30b5ee/imgs/database_diagram.png?raw=true)
+![Database Schema](https://github.com/jovandrobnjak02/adaptive-workout-recommender/blob/042a819978e895a7e3c22cdeb9cdd62c34097df0/imgs/database_diagram.png?raw=true)
