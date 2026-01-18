@@ -99,5 +99,6 @@ Overall I didn't have to use much of the web to come up with my solutions. The t
 1. Think - how can I solve this using vectors and/or maps
    1.  Is there a function that does that for me first
 1. Implement that solution as simply as possible
+
 The biggest hurdle as I mentioned was getting into this mindset itself and working with the clojure way of writing functions and stepping away from the .call() notation and into the (do ) notation that clojure uses.
 However, trough trial and error, it became an enjoyable experience.
