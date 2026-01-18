@@ -51,9 +51,9 @@ Here the [next.jdbc documentation](https://cljdoc.org/d/com.github.seancorfield/
 This also included login on how to forward database responses to clojure data structures.
 
 
-# The CLI – The Most Difficult Part of the Project
+# The CLI
 
-The command-line interface (core.clj) was the hardest part of the entire project.
+The command-line interface (core.clj) was the hardest part of the entire project for me personally.
 The CLI:
 * Reads user input
 * Validates input
