@@ -2,9 +2,11 @@ This page describes the core domain concepts used by the Adaptive Workout Recomm
 
 # User
 
-A User represents a single individual using the system. In the current MVP, only a single default user exists.
+A User represents a single individual using the system.
 
-The user entity serves primarily as an ownership boundary for all other data, including profiles, workouts, logs, and learned model weights.
+In the current MVP, users can register and log in. Each user has their own training history, profile, workouts, and learned model weights.
+
+The user entity serves primarily as an ownership boundary for all other data, including profiles, workouts, logs, and model weights.
 
 # Profile
 
