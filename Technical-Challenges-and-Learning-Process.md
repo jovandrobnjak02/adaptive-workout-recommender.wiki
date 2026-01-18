@@ -30,12 +30,12 @@ I did not know what kind of algorithm to use for predicting training weights.
 
 During classes, I saw how easy it is to build a neural network in clojure. This inspired me, but I decided that it was too complex for my project, and that I lacked data to train one.
 
-Instead, I implemented a simple regression-based approach.
+Instead, I implemented a simple regression-based approach. I decided on this model while listening to Andrew Ng's course on machine learning since I have no prior experience in that area.
 The model estimates the next weight based on past logged performance and applies limits so that the weight does not increase too fast.
 
 This solution was easier to develop, easier to debug, and more suitable for this project.
 
-# Choosing Model Features from Real Training Experience
+## Choosing Model Features from Real Training Experience
 
 When deciding which inputs the regression should use, I looked at how my personal trainer evaluates my training.
 
