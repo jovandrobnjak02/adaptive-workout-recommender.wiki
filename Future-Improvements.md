@@ -13,13 +13,13 @@ Metrics such as sleep duration and quality, resting heart rate, heart rate varia
 
 The current learning approach is deliberately simple and purely data-driven. While this supports explainability, future versions could benefit from incorporating expert-defined training principles alongside learned behavior.
 
-For example, progression rates could differ between compound and isolation exercises, or between beginner and advanced users. Expert rules could act as soft constraints that guide learning rather than replace it, allowing the system to remain adaptive while respecting established strength training practices.
+For example, progression rates could differ between compound and isolation exercises, or between beginner and advanced users. Expert rules could act as soft constraints that guide learning instead of replacing it. This keeps the system adaptive while still following basic strength training principles.
 
 ## Advanced Training Adjustments
 
 Several important training concepts were intentionally excluded from the MVP but represent natural extensions of the system.
 
-Future versions could support tracking reps in reserve (RIR) to better estimate effort and fatigue, enabling more precise intensity control. The system could also introduce deload weeks when sustained fatigue or stalled performance is detected, as well as recovery-focused sessions during periods of low readiness.
+Future versions could support tracking reps in reserve (RIR) to better estimate effort and fatigue. This would allow more precise control of training intensity. The system could also introduce deload weeks when sustained fatigue or stalled performance is detected, as well as recovery-focused sessions during periods of low readiness.
 
 Additional improvements could include missed workout adaptation, where the system adjusts volume or intensity after time off, and injury awareness, allowing certain exercises to be avoided or replaced. The ability to substitute exercises mid-workout, for example when equipment is unavailable, would further improve real-world usability.
 
