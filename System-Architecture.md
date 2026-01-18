@@ -1,7 +1,6 @@
 At a high level, the application follows a layered architecture:
 
-![Architecture Diagram](https://github.com/jovandrobnjak02/adapt
-ive-workout-recommender/blob/6324d66bd92a9854c2a1a49ba1e6cdf2cb30b5ee/imgs/architecture_diagram.drawio.png?raw=true)
+![Architecture Diagram](https://github.com/jovandrobnjak02/adaptive-workout-recommender/blob/6324d66bd92a9854c2a1a49ba1e6cdf2cb30b5ee/imgs/architecture_diagram.drawio.png?raw=true)
 
 Each layer has a single responsibility and depends only on the layers below it.
 
