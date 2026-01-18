@@ -16,15 +16,15 @@ The CLI prompts the user for readiness input. The service layer loads required d
 
 The CLI layer is implemented in core.clj and serves as the entry point of the application.
 
-This layer is responsible for displaying menus, prompting the user for input, validating basic input constraints, and formatting output in a human-readable way.
+This layer is responsible for displaying menus, prompting the user for input, validating basic input constraints, and formatting output in a human-readable way. It also handles user authentication flows such as login, registration, and profile configuration.
 
 By isolating all input/output behavior in this layer, the rest of the system remains independent of how users interact with it. This makes it possible to replace the terminal interface with a web or mobile interface in the future without rewriting the core logic.
 
 # Service Layer
 
-The service layer acts as an orchestration layer between the CLI and the domain logic. Its purpose is to coordinate complete use cases rather than implement decision-making logic.
+The service layer acts as an orchestration layer between the CLI and the domain logic. Its purpose is to coordinate complete use cases rather than implement decision-making logic. This includes authentication-related use cases such as registering users, validating credentials, and loading or creating user profiles.
 
-This layer loads all required data from the persistence layer, prepares inputs for the domain logic, invokes the appropriate logic functions, and persists the resulting outputs.
+This layer loads all required data from the persistence layer, prepares inputs for the domain logic, invokes the appropriate logic functions, and persists the resulting outputs. 
 
 # Domain Logic Layer
 
@@ -42,7 +42,7 @@ Each persistence namespace typically corresponds to a domain concept such as exe
 
 # Database Layer
 
-PostgreSQL serves as the single source of truth for application state. It stores user profiles, exercise definitions, generated workouts, logged training data, readiness inputs, and regression model weights.
+PostgreSQL serves as the single source of truth for application state. It stores user accounts and credentials, user profiles, exercise definitions, generated workouts, logged training data, readiness inputs, and regression model weights.
 
 The database schema enforces data integrity through foreign keys, constraints, and indexes. JSONB is used for storing regression weights to allow flexible and incremental updates without requiring schema changes as the model evolves.
 
