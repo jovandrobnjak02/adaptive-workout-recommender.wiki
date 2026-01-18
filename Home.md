@@ -39,7 +39,7 @@ All interaction happens through a terminal-based CLI, backed by a PostgreSQL dat
 Many features commonly found in fitness applications (such as periodization, deloads, injury handling, and RIR tracking) are intentionally omitted. This keeps the system easier to understand, explain, and reason about.
 
 # Links to other pages
-1. [System Architecture](https://github.com/jovandrobnjak02/adaptive-workout-recommender/wiki/System-Architecture)
+1. [Architecture](https://github.com/jovandrobnjak02/adaptive-workout-recommender/wiki/Architecture)
 1. [Domain Model](https://github.com/jovandrobnjak02/adaptive-workout-recommender/wiki/Domain-Model)
 1. [Workout Generation and Adaptation Logic](https://github.com/jovandrobnjak02/adaptive-workout-recommender/wiki/Workout-Generation-and-Adaptation-Logic)
 1. [Future Improvements](https://github.com/jovandrobnjak02/adaptive-workout-recommender/wiki/Future-Improvements)
