@@ -20,8 +20,7 @@ The system treats load recommendation as a simple prediction problem. Based on w
 
 For every exercise, the system stores a small set of regression weights for the user. These weights are used to calculate a target load from inputs such as previous load, target repetitions, readiness, and how long it has been since the exercise was last performed.
 
-A basic linear model is used on purpose. It is easy to understand, easy to control, and avoids unpredictable behavior. When there is not enough history for an exercise, the system does not guess a load. Instead, it asks the user to choose a weight that feels challenging on their own.
-
+When there is not enough history for an exercise, the system does not guess a load. Instead, it asks the user to choose a weight that feels challenging on their own.
 All recommended loads are limited by safety rules. This prevents sudden jumps and helps ensure steady, gradual progression.
 
 # Learning Loop and Adaptation
@@ -30,7 +29,7 @@ After training, the user logs what they actually did for each set, including rep
 
 The system uses this logged data to update the regression weights for each exercise. Updates are small and conservative, so recommendations improve slowly rather than changing drastically.
 
-Over time, this creates a feedback loop:
+Over time, this creates a loop:
 
 * The system generates a workout
 
