@@ -1,7 +1,7 @@
-This section describes how the project was developed step by step, what technical problems appeared, and how I solved them.
-The biggest challenge was learning clojure itself and building a command-line interface (CLI) that connects all parts of the system.
+This section is a roadmap how the project was developed, but mostly talks about the problems I encountered during development.
+The biggest challenge was learning clojure itself and building a CLI that connects all parts of the system.
 
-# Learning clojure Basics (Lists, Maps, Keywords)
+# Learning clojure Basics
 The first step was learning the basics of clojure.
 I started with simple lists and maps to describe exercises, muscle groups, and difficulty levels.
 
@@ -21,7 +21,9 @@ Examples include:
 
 * Mapping templates (full-body, upper-lower, etc.) to muscle groups
 
-Functions like select-exercises helped me learn how to use filter, map, and <= comparisons in a functional way.
+_these were the assignments from the first classes_
+
+Functions like select-exercises helped me learn how to use filter and map
 
 # Weight Prediction Using Regression (Design Problem)
 
@@ -30,10 +32,8 @@ I did not know what kind of algorithm to use for predicting training weights.
 
 During classes, I saw how easy it is to build a neural network in clojure. This inspired me, but I decided that it was too complex for my project, and that I lacked data to train one.
 
-Instead, I implemented a simple regression-based approach. I decided on this model while listening to Andrew Ng's course on machine learning since I have no prior experience in that area.
+Instead, I implemented a simple regression-based approach. I decided on this model while listening to [Andrew Ng's course on machine learning](https://www.youtube.com/watch?v=vStJoetOxJg&list=PLkDaE6sCZn6FNC6YRfRQc_FbeQrF8BwGI) since I have no prior experience in that area.
 The model estimates the next weight based on past logged performance and applies limits so that the weight does not increase too fast.
-
-This solution was easier to develop, easier to debug, and more suitable for this project.
 
 ## Choosing Model Features from Real Training Experience
 
@@ -48,6 +48,8 @@ Designing the database schema was not difficult for me, since I have a backgroun
 However, connecting clojure to PostgreSQL was new. I used next.jdbc for database access.
 Here the [next.jdbc documentation](https://cljdoc.org/d/com.github.seancorfield/next.jdbc) was the most help
 
+This also included login on how to forward database responses to clojure data structures.
+
 
 # The CLI – The Most Difficult Part of the Project
 
@@ -57,7 +59,6 @@ The CLI:
 * Validates input
 * Controls program flow
 * Calls services and database code
-* Keeps state (for example, the last generated workout)
 
 This made it the file with the most complex logic.
 Example of this logic that classes helped me understand better:
@@ -79,19 +80,6 @@ What helped me here were mostly the classes to understand the loop and recur and
 
 At first, I tried to use map for everything. This caused problems when I only wanted to print or insert data.
 Then we started looking into functions with side effects during classes and that made me look into the doseq function and other similar examples 
-
-# CLI Formatting and User Experience
-
-Making the CLI output readable was harder than expected.
-
-Functions like:
-* title-case
-* fmt-load
-* fmt-muscles
-
-were added to make the output clearer.
-
-This required a lot of work with clojure.string and careful formatting. (here the [cheat sheet](https://clojure.org/api/cheatsheet) also helped specifically the String part)
 
 # Overall
 Overall I didn't have to use much of the web to come up with my solutions. The thinking I developed overtime is
