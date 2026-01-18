@@ -1,4 +1,4 @@
-This page describes the core domain concepts used by the Adaptive Workout Recommender and explains how they relate to one another.
+This page describes the core concepts used by the Adaptive Workout Recommender and explains how they relate to one another.
 
 # User
 
