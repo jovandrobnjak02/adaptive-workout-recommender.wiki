@@ -1,7 +1,7 @@
 # Welcome to the adaptive-workout-recommender wiki!
 
-This Wiki documents the design decisions, algorithms, and architecture behind the project.  
-If you’re looking for how to run the application, please start with the README instead.
+This wiki documents architecture, design and thinking behind the project, along with the challenges of developing this application.
+For a quick start guide please read the README 
 
 # About the Project
 
@@ -10,10 +10,7 @@ There are no long-term plans or fixed schedules. Instead, the system adapts each
 
 Based on current readiness signals and historical training data, the application generates a reasonable and challenging workout while keeping load progression safe.
 
-In its current state, the application is a **terminal-based interactive CLI**.  
-Users can **register, log in, and configure their own training profile**. The system then stores workout history and adapts recommendations over time.
-
-This project is built as an **MVP (Minimum Viable Product)** with learning and future expansion in mind.
+In its current state, the application is a **terminal-based interactive CLI** in which user can create their profile and log workouts to build history to which the system adapts.
 
 ## Core Idea
 
@@ -26,11 +23,11 @@ By tracking past performance and combining it with daily readiness inputs, the s
 At a high level, the system:
 
 * Loads a user account and training profile
-* Loads the exercise catalog
-* Collects a short readiness check-in
+* Loads the exercise catalog from the database
+* Collects a short readiness check-in (fatigue, sleep, nutrition)
 * Generates a workout based on:
   * Training split and sequence
-  * Readiness signals
+  * Readiness parameters
   * Exercise difficulty
 * Prescribes:
   * Exercises
@@ -40,8 +37,6 @@ At a high level, the system:
 * Uses logged data to influence future recommendations
 
 All interaction happens through a terminal-based CLI, backed by a PostgreSQL database.
-
-This project is an **active learning exercise** and not a finished product.
 
 Many features commonly found in fitness applications (such as periodization, deloads, injury handling, and RIR tracking) are intentionally omitted. This keeps the system easier to understand, explain, and reason about.
 
