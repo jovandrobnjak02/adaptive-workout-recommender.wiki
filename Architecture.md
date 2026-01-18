@@ -4,12 +4,6 @@ At a high level, the application follows a layered architecture:
 
 Each layer has a single responsibility and depends only on the layers below it.
 
-# High-Level Data Flow
-
-A typical workflow (generating and logging a workout) looks like this:
-
-The CLI asks the user for readiness input. The service layer loads required data from the database and then logic layer generates a workout. The service layer then saves the generated workout which is shown in the CLI to the user. When the workout is finished the user logs performed sets and the service layer saves the logs. This logged data then influences any future workouts
-
 # CLI Layer
 
 The CLI layer is implemented in core.clj and serves as the first layer of the application.
