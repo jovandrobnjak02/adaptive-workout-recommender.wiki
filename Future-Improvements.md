@@ -30,12 +30,6 @@ The MVP uses a terminal interface for simplicity. In the future, the system coul
 
 A graphical interface would make it easier to log workouts, view progress, and understand training history. Since the core logic is separate from the interface, these changes would not require major redesign.
 
-## Authentication and Multi-User Support
-
-Currently, the system supports only one default user. A future version could add user accounts with login and authentication.
-
-This would allow multiple users to store their own profiles, workouts, and learning models, making the system usable by more than one person.
-
 ## Error Handling and Reliability
 
 The MVP focuses on core functionality and does not handle all error cases. Future improvements could include better input validation, clearer error messages, and safer handling of database or connection errors.
