@@ -1,43 +1,39 @@
-This page describes possible improvements to the Adaptive Workout Recommender beyond the current MVP. These features were intentionally left out of the first version to keep the system simple, clear, and easy to understand.
+This page describes possible improvements to the Adaptive Workout Recommender beyond the currently developed features. These features were intentionally left out of the first version to keep the system simple, clear, and easy to understand.
 
 The improvements are grouped into new features and technical improvements.
 
 # New Features
-## External Fatigue and Readiness Data
+## Collecting user data from outside sources
 
-In the current system, readiness is collected manually through user input. A future version could improve fatigue estimation by integrating data from external sources such as smart watches and fitness trackers.
+In the current system user enters readiness data on his own trough the CLI. In the future versions of the application, the app could get the data from health apps, smart watches and other external sources to deduce the readiness of the user on its own. That way we don't the app does not rely on the subjective inputs of the user but rather the deterministic measurements of the sensors.
 
-Metrics such as sleep duration and quality, resting heart rate, heart rate variability (HRV), and daily activity levels could be used to provide a more objective measure of recovery. This would reduce reliance on subjective self-reporting and allow the system to react more accurately to accumulated fatigue.
+## Learning Algorithm Enhanced by Expert Knowledge
 
-## Learning Enhanced by Expert Knowledge
+The current approach to the learning algorithm is purely data driven and treats all exercises and users the same way. One of the possible improvements is to incorporate more expert domain knowledge. For example, some isolation exercises have a slower progression rate then compound exercises, some muscle groups respond better to higher repetition count some respond to heavier load and less repetitions. This could be achieved by bringing domain experts to help in the development like physicians and physiatrists.
 
-The current learning approach is deliberately simple and purely data-driven. While this supports explainability, future versions could benefit from incorporating expert-defined training principles alongside learned behavior.
+## Advanced Training Concepts
 
-For example, progression rates could differ between compound and isolation exercises, or between beginner and advanced users. Expert rules could act as soft constraints that guide learning instead of replacing it. This keeps the system adaptive while still following basic strength training principles.
+Several training concepts were excluded from the system as to make the development simpler and the algorithm easier to implement. In the future, concepts such as RIR (reps in reserve), de-load weeks (weeks in which less volume is done on workouts, regardless of readiness, to avoid overloading the organism), or recovery focused sessions that help the user recover from an injury.
 
-## Advanced Training Adjustments
+Two important concepts that were intentionally due to their complexity is missed workouts and equipment unavailability. The system does not account for equipment not being available to the user and just generates the best possible exercise. The system should in the future offer a substitution exercises to the user based on available equipment.
 
-Several important training concepts were intentionally excluded from the MVP but represent natural extensions of the system.
+The system also generates the next workout in sequence regardless of the time of the last workout. If a user is doing a upper-lower split where upper and lower workouts alternate with each other, the system will generate a workout that is next in order regardless of how apart the user generated these two workouts. The application should in the future take this into account as an important factor when deciding what workout to give to the user, perhaps by giving a slightly easier repeated first workout in the sequence.
 
-Future versions could support tracking reps in reserve (RIR) to better estimate effort and fatigue. This would allow more precise control of training intensity. The system could also introduce deload weeks when sustained fatigue or stalled performance is detected, as well as recovery-focused sessions during periods of low readiness.
+## User Training Journey Progression
 
-Additional improvements could include missed workout adaptation, where the system adjusts volume or intensity after time off, and injury awareness, allowing certain exercises to be avoided or replaced. The ability to substitute exercises mid-workout, for example when equipment is unavailable, would further improve real-world usability.
+Currently the only thing that updates as the user progresses is the users exercise load algorithm which learns about the user as the user logs more workouts. However at some point in the users training journey the algorithm should recognize the "level up" of the user's training profile from beginner to intermediate or from intermediate to advanced and start suggesting harder and more challenging workouts. This could perhaps be done by placing a threshold on each level of users experience (for example 250 beginner workouts)
 
 # Technical Improvements
 ## User Interface
 
 The MVP uses a terminal interface for simplicity. In the future, the system could be extended with a mobile app or a web interface.
 
-A graphical interface would make it easier to log workouts, view progress, and understand training history. Since the core logic is separate from the interface, these changes would not require major redesign.
-
 ## Error Handling and Reliability
 
-The MVP focuses on core functionality and does not handle all error cases. Future improvements could include better input validation, clearer error messages, and safer handling of database or connection errors.
+The MVP focuses on core functionality and does not handle all error cases. Future improvement could be bringing error handling and reliability of the application to a higher level.
 
 Better logging would also help with debugging and maintenance.
 
 ## System and Performance Improvements
 
 As the system grows, performance improvements may be needed. This could include caching commonly used data, improving database queries, and updating learning models in the background.
-
-These changes would help the system scale without changing its core behavior.
