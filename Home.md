@@ -8,19 +8,17 @@ For a quick start guide please read the README
 Adaptive-workout-recommender is designed to generate a workout at the moment you want to train.  
 There are no long-term plans or fixed schedules. Instead, the system adapts each workout based on how you feel today and how you performed in the past.
 
-Based on current readiness signals and historical training data, the application generates a reasonable and challenging workout while keeping load progression safe.
+Based on current readiness and historical training data, the system generates a workout that is both reasonable and challenging which will make the user progress in their fitness journey.
 
-In its current state, the application is a **terminal-based interactive CLI** in which user can create their profile and log workouts to build history to which the system adapts.
+In its current state, the application is a terminal-based interactive CLI in which user can create their profile and log workouts to build history to which the system adapts.
 
 ## Core Idea
 
-The core idea of this project is a system that continuously learns about the user and their capabilities.
+The core idea of this application is a system that continuously learns and adapts to its users.
 
-By tracking past performance and combining it with daily readiness inputs, the system adapts exercise selection, volume, and load recommendations. The goal is to create workouts that are challenging, realistic, and sustainable over time.
+By keeping track of past performance and readiness inputs, the system adapts exercise selection, volume, and load recommendations. The goal is to create workouts that are challenging, realistic, and sustainable over time.
 
-# What the System Does Today
-
-At a high level, the system:
+# Current capabilities of the system:
 
 * Loads a user account and training profile
 * Loads the exercise catalog from the database
