@@ -1,4 +1,4 @@
-This page describes the core domain concepts used by the Adaptive Workout Recommender and explains how they relate to one another. The domain model represents the system’s understanding of users, training structure, and historical performance.
+This page describes the core domain concepts used by the Adaptive Workout Recommender and explains how they relate to one another.
 
 # User
 
@@ -6,11 +6,11 @@ A User represents a single individual using the system.
 
 In the current MVP, users can register and log in. Each user has their own training history, profile, workouts, and learned model weights.
 
-The user entity serves primarily as an ownership boundary for all other data, including profiles, workouts, logs, and model weights.
+The user entity serves primarily as an owner for all other data, including profiles, workouts, logs, and model weights.
 
 # Profile
 
-A Profile defines how a user trains in general. It captures long-term configuration rather than day-to-day state.
+A Profile defines how a user trains in general. It captures long-term configuration.
 
 A profile includes:
 
@@ -18,7 +18,7 @@ A profile includes:
 
 * Training frequency (days per week)
 
-* Training split (e.g., full-body, upper/lower)
+* Training split (full-body, upper/lower...)
 
 The profile influences exercise selection, difficulty limits, and volume prescription.
 
@@ -36,7 +36,7 @@ Each exercise is defined by:
 
 * Difficulty level
 
-Exercises are static reference data and are shared across all workouts. They are used by the generation logic to select appropriate movements for a given training day.
+Exercises are seeded data shared across the system used for generating the workouts.
 
 # Workout
 
@@ -44,7 +44,7 @@ A Workout represents a single generated training session.
 
 It records:
 
-* The training template used (e.g., upper body, lower body)
+* The training template used (upper body, lower body)
 
 * The position in the training sequence
 
@@ -100,7 +100,7 @@ Each log entry records:
 
 * Load used
 
-Logs represent the actual training performed and form the primary data source for adaptation and learning.
+Logs represent the actual training performed and the primary data source for adaptation and learning.
 
 # Model Weights
 
@@ -108,7 +108,7 @@ Model Weights store per-exercise regression parameters used to recommend trainin
 
 Weights are associated with a specific user and exercise and are updated incrementally over time based on logged performance.
 
-They enable the system to adapt load recommendations without requiring complex or opaque models.
+They enable the system to adapt load recommendations.
 
 # Database Schema
 
