@@ -40,7 +40,7 @@ Many features commonly found in fitness applications (such as periodization, del
 
 # Links to other pages
 1. [Architecture](https://github.com/jovandrobnjak02/adaptive-workout-recommender/wiki/Architecture)
-1. [Model](https://github.com/jovandrobnjak02/adaptive-workout-recommender/wiki/Domain-Model)
+1. [Model](https://github.com/jovandrobnjak02/adaptive-workout-recommender/wiki/Model)
 1. [Workout Generation and Adaptation Logic](https://github.com/jovandrobnjak02/adaptive-workout-recommender/wiki/Workout-Generation-and-Adaptation-Logic)
 1. [Future Improvements](https://github.com/jovandrobnjak02/adaptive-workout-recommender/wiki/Future-Improvements)
 1. [Technical Challenges and Learning Process](https://github.com/jovandrobnjak02/adaptive-workout-recommender/wiki/Technical-Challenges-and-Learning-Process)
